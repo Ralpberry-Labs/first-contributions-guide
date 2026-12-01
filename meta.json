@@ -1,0 +1,26 @@
+{
+  "description": "How to make your first open source contribution, step by step: find a good first issue, fork, clone, branch, commit, open a pull request and handle review. Includes beginner-friendly projects, programs like GSoC, Outreachy and Hacktoberfest, and a free good-first-issue finder script.",
+  "topics": [
+    "first-contributions",
+    "open-source",
+    "first-pull-request",
+    "good-first-issue",
+    "beginner-friendly",
+    "contributing",
+    "git",
+    "github",
+    "pull-request",
+    "hacktoberfest",
+    "gsoc",
+    "outreachy",
+    "open-source-contribution",
+    "beginners",
+    "react",
+    "javascript",
+    "contributions-welcome",
+    "opensource",
+    "ai",
+    "beginner"
+  ],
+  "pages": true
+}

@@ -1,0 +1,6 @@
+title: "How to Make Your First Open Source Contribution: Step-by-Step Guide for Beginners (2027)"
+description: "How to make your first open source contribution, step by step: find a good first issue, fork, clone, branch, commit, open a pull request and handle review. Includes beginner-friendly projects, programs like GSoC, Outreachy and Hacktoberfest, and a free good-first-issue finder script."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
